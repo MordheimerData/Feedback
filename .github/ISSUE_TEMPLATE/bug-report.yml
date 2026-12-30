@@ -1,0 +1,95 @@
+name: Bug report
+description: Report something that is not working correctly on Mordheimer.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for helping improve Mordheimer!
+
+        Please check the existing issues before submitting a report.
+        Report one problem per issue and fill in as much information as you can.
+        You do not need any technical knowledge.
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: Where did you encounter the problem?
+      options:
+        - Roster builder
+        - Website, navigation or filters
+        - Other
+    validations:
+      required: true
+
+  - type: input
+    id: page
+    attributes:
+      label: Page link
+      description: Copy the address of the affected page from your browser.
+      placeholder: https://mordheimer.net/...
+    validations:
+      required: false
+
+  - type: textarea
+    id: actual
+    attributes:
+      label: What happened?
+      description: Describe the problem, including any error message you saw.
+      placeholder: When I clicked the button, ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: What should have happened?
+      description: Explain what you expected to happen instead.
+    validations:
+      required: true
+
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: How can we reproduce the problem?
+      description: Describe what you did before the problem occurred. If you cannot reproduce it, say so.
+      placeholder: |
+        1. Open ...
+        2. Select ...
+        3. Click ...
+    validations:
+      required: false
+
+  - type: textarea
+    id: roster
+    attributes:
+      label: Warband and campaign details
+      description: If this is a roster builder issue, include the details that apply.
+      placeholder: |
+        Warband:
+        Affected warrior, item or skill:
+        New warband or ongoing campaign:
+        Admin Mode (on/off):
+        Selected campaign settings and publication grade:
+    validations:
+      required: false
+
+  - type: input
+    id: device
+    attributes:
+      label: Device and browser
+      description: Let us know what you were using when the problem occurred.
+      placeholder: Windows PC with Chrome, iPhone with Safari, etc.
+    validations:
+      required: false
+
+  - type: textarea
+    id: attachments
+    attributes:
+      label: Screenshots, roster backup or additional information
+      description: |
+        You can drag and drop screenshots or attach an exported roster backup as a ZIP file if it helps reproduce the problem.
+        All issues and attachments are public. Remove any personal or private information before uploading.
+    validations:
+      required: false
